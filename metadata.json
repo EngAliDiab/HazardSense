@@ -1,0 +1,6 @@
+{
+  "name": "HazardSense",
+  "description": "AI-powered industrial computer vision safety portal for real-time PPE compliance, restricted zone protection, and live incident response.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
